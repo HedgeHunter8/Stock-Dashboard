@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 22:45 UTC",
+  "updated": "2026-12-04 11:59 UTC",
   "data": {
     "AAPL": {
       "current": 0.020961935835124044,
@@ -456,22 +456,22 @@
       "history": [
         {
           "year": 2022,
-          "fcfYield": 0.0906
+          "fcfYield": 0.0911
         },
         {
           "year": 2023,
-          "fcfYield": 0.1369
+          "fcfYield": 0.1377
         },
         {
           "year": 2024,
-          "fcfYield": 0.1282
+          "fcfYield": 0.129
         },
         {
           "year": 2025,
-          "fcfYield": 0.1171
+          "fcfYield": 0.1178
         }
       ],
-      "avg5y": 0.1182
+      "avg5y": 0.1189
     },
     "CMCSA": {
       "current": 0.14784259716657044,
@@ -784,18 +784,18 @@
       "history": [
         {
           "year": 2023,
-          "fcfYield": 0.0357
+          "fcfYield": 0.0359
         },
         {
           "year": 2024,
-          "fcfYield": 0.0484
+          "fcfYield": 0.0487
         },
         {
           "year": 2025,
-          "fcfYield": 0.0483
+          "fcfYield": 0.0486
         }
       ],
-      "avg5y": 0.0441
+      "avg5y": 0.0444
     },
     "HIMS": {
       "current": 0.1588874247235087,
@@ -1121,7 +1121,7 @@
       "avg5y": 0.0345
     },
     "MDT": {
-      "current": null,
+      "current": 0.05522868141066279,
       "history": [
         {
           "year": 2023,
@@ -1634,7 +1634,7 @@
       "avg5y": 0.0169
     },
     "TMDX": {
-      "current": 0.0065937512024780666,
+      "current": 0.008463303976835463,
       "history": [
         {
           "year": 2022,
@@ -1700,7 +1700,7 @@
       "avg5y": 0.0064
     },
     "TTAN": {
-      "current": 0.025664413524419918,
+      "current": 0.02280000728176401,
       "history": [
         {
           "year": 2024,
