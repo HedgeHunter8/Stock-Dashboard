@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 05:06 UTC",
+  "updated": "2026-12-06 04:31 UTC",
   "data": {
     "AAPL": {
       "current": 0.02102133102922841,
@@ -280,22 +280,22 @@
       "avg5y": 0.1176
     },
     "BABA": {
-      "current": -0.3729008073146046,
+      "current": -0.37263492881286325,
       "history": [
         {
           "year": 2023,
-          "fcfYield": 0.8994
+          "fcfYield": 0.8988
         },
         {
           "year": 2024,
-          "fcfYield": 0.7339
+          "fcfYield": 0.7333
         },
         {
           "year": 2025,
-          "fcfYield": 0.2134
+          "fcfYield": 0.2133
         }
       ],
-      "avg5y": 0.6156
+      "avg5y": 0.6151
     },
     "BAC": {
       "current": null,
@@ -320,26 +320,26 @@
       "avg5y": 0.0452
     },
     "BIDU": {
-      "current": -0.3130975535610174,
+      "current": -0.3131625908965762,
       "history": [
         {
           "year": 2022,
-          "fcfYield": 0.5661
+          "fcfYield": 0.5663
         },
         {
           "year": 2023,
-          "fcfYield": 0.7745
+          "fcfYield": 0.7747
         },
         {
           "year": 2024,
-          "fcfYield": 0.5623
+          "fcfYield": 0.5625
         },
         {
           "year": 2025,
-          "fcfYield": -0.4521
+          "fcfYield": -0.4522
         }
       ],
-      "avg5y": 0.3627
+      "avg5y": 0.3628
     },
     "BKNG": {
       "current": 0.06798290459291129,
@@ -540,7 +540,7 @@
       "avg5y": 0.0896
     },
     "CRM": {
-      "current": 0.12359887879468602,
+      "current": 0.11959784827845489,
       "history": [
         {
           "year": 2023,
@@ -1700,7 +1700,7 @@
       "avg5y": 0.0064
     },
     "TTAN": {
-      "current": 0.021096218400514167,
+      "current": 0.02504693764198081,
       "history": [
         {
           "year": 2024,
