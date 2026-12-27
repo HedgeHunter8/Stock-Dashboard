@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 03:45 UTC",
+  "updated": "2026-12-27 03:02 UTC",
   "data": {
     "AAPL": {
       "current": 0.02103349239818145,
@@ -332,26 +332,26 @@
       "avg5y": 0.0452
     },
     "BIDU": {
-      "current": -0.30875294681401805,
+      "current": -0.3068822506959808,
       "history": [
         {
           "year": 2022,
-          "fcfYield": 0.5668
+          "fcfYield": 0.5626
         },
         {
           "year": 2023,
-          "fcfYield": 0.7754
+          "fcfYield": 0.7696
         },
         {
           "year": 2024,
-          "fcfYield": 0.563
+          "fcfYield": 0.5588
         },
         {
           "year": 2025,
-          "fcfYield": -0.4526
+          "fcfYield": -0.4492
         }
       ],
-      "avg5y": 0.3631
+      "avg5y": 0.3604
     },
     "BKNG": {
       "current": 0.06687207089914361,
